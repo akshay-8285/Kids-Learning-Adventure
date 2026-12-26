@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a0b4a6ff19773e4db8192561ad2cff4, type: 3}
+  m_Name: Level_05_MonsterMixChallenge
+  m_EditorClassIdentifier: Assembly-CSharp::MathMonsterAdventure.Data.LevelData
+  levelId: 5
+  levelName: Monster Mix Challenge
+  difficulty: 2
+  enabledOperations: 2
+  minNumber: 1
+  maxNumber: 12
+  numberOfQuestions: 8
+  timeLimitSeconds: 90
+  rewardStars: 3
+  accentColor: {r: 0.98, g: 0.45, b: 0.62, a: 1}
